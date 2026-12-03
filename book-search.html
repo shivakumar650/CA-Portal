@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CA Portal - Book Search</title>
+</head>
+<body>
+    <h1>Book Search</h1>
+
+    <input type="text"
+           id="search"
+           placeholder="Enter book name">
+
+    <button onclick="searchBook()">
+        Search
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+        function searchBook() {
+            let book = document.getElementById("search").value;
+
+            if (book.trim() === "") {
+                document.getElementById("result").innerHTML =
+                    "Please enter a book name";
+            } else {
+                document.getElementById("result").innerHTML =
+                    "Searching for: " + book;
+            }
+        }
+    </script>
+</body>
+</html>
